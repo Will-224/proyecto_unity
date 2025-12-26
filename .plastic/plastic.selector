@@ -1,0 +1,4 @@
+repository "proyecto_1 2025-12-24_20-58-03/proyecto_1@4673923551885@cloud"
+  path "/"
+    br "/main"
+    co "/main"
